@@ -1,0 +1,1 @@
+The purpose of this documentation is to guide the developer on how to integrate with the API, describing the features, methods to be used.   
