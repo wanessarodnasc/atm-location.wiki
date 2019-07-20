@@ -8,3 +8,12 @@ You will notice that JSON data provided by this service is well-formed but conta
  
 Use Spring Boot and Maven. If you do not have experience in these frameworks, please feel free to use an alternative. 
  
+**Architecture** 
+
+There is no limitation. Design your application anyway you want but focus on best practices, clean and reusable code. Show us that you know how to produce high quality modern web applications. Acceptance Criteria: 
+ 
+* Restful API Accept and return JSON <br>
+* Test automation for unit testing and integration testing <br>
+* JDK8 or higher <br>
+* Build with a Java build tool <br>
+* Build executable JAR as Deployment Artifact <br>
